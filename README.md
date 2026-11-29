@@ -43,7 +43,7 @@ The portfolio combines a minimalist editorial design with accessible interaction
 
 | Project      | Description                                                                                    | Live Demo                                        | Repository                                               |
 | ------------ | ---------------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------- |
-| Saturnino    | Local-first project and task management PWA with interactive Kanban boards and offline support | [Live Demo](https://saturnino-app.vercel.app/)   | [GitHub](https://github.com/arafamdev/saturnino)         |
+| Saturnino    | Local-first project and task management PWA with interactive Kanban boards and offline support | [Live Demo](https://saturnino.app/)              | [GitHub](https://github.com/arafamdev/saturnino)         |
 | Djumbai Cine | Movie and TV show discovery application                                                        | [Live Demo](https://djumbai-cine.vercel.app/)    | [GitHub](https://github.com/arafamdev/djumbai-cine)      |
 | Atmos        | Weather application with forecasts and location search                                         | [Live Demo](https://atmos-by-arafam.vercel.app/) | [GitHub](https://github.com/arafamdev/atmos-weather-app) |
 | DoNext       | Responsive task manager with local persistence                                                 | [Live Demo](https://do-next-app.vercel.app/)     | [GitHub](https://github.com/arafamdev/do-next)           |
