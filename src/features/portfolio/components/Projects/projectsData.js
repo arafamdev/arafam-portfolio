@@ -21,7 +21,7 @@ export const projects = [
       'i18next',
       'Vitest',
     ],
-    liveUrl: 'https://saturnino-app.vercel.app/',
+    liveUrl: 'https://saturnino.app/',
     githubUrl: 'https://github.com/arafamdev/saturnino',
     images: {
       desktop: {
